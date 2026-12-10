@@ -1,9 +1,17 @@
-# HardeningTomcat (beta)
+<div align="center">
+
+# HardeningTomcat
+
+**Recon · Survey · Strike — audit and harden Windows against CIS, Microsoft and DISA STIG baselines.**
 
 [![CI](https://github.com/greenjacketcoder/hardeningtomcat/actions/workflows/ci.yml/badge.svg)](https://github.com/greenjacketcoder/hardeningtomcat/actions/workflows/ci.yml)
 ![PowerShell 5.1 | 7+](https://img.shields.io/badge/PowerShell-5.1%20%7C%207%2B-5391FE?logo=powershell&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![Status: Beta](https://img.shields.io/badge/status-beta-orange)
+
+[Quick start](#quick-start) · [Tutorial](docs/tutorial-first-audit.md) · [Safe Strike](docs/howto-safe-strike.md) · [Reference](docs/reference-invoke-hardeningtomcat.md) · [Changelog](CHANGELOG.md)
+
+</div>
 
 ```
                                   :
@@ -32,6 +40,19 @@
                      recon . survey . strike
                    Windows hardening, locked on
 ```
+
+## Contents
+
+- [What it is](#what-it-is)
+- [Requirements](#requirements)
+- [Install](#install)
+- [Quick start](#quick-start)
+- [The three modes](#the-three-modes)
+- [Common commands](#common-commands)
+- [Safety model](#safety-model)
+- [Documentation](#documentation)
+- [Where the finding lists come from](#where-the-finding-lists-come-from)
+- [How it works](#how-it-works)
 
 ## What it is
 
